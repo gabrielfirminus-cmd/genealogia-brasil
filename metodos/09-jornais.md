@@ -50,6 +50,31 @@ Testado em 27/12/2026 no Almanak Laemmert: uma frase com 12 ocorrências caiu pa
 
 Engana quando a página não repete o nome do lugar: a lista de uma cidade pode continuar da página anterior. Zero com uma palavra só não descarta. Teste duas ou três, e a grafia antiga do lugar. Deu ocorrência com o seu lugar? Aí vale abrir e ler.
 
+### O zero da contagem: espere, e use dois controles
+
+A contagem engana de um jeito específico: enquanto o site soma, a tabela das décadas aparece inteira com **0** em todas as linhas, igual a um resultado vazio de verdade. Quem anota nessa hora guarda um zero que não existe, e pior, tira conclusão dele.
+
+1. Espere a tela **parar de mudar**: leia a tabela, conte uns segundos, leia de novo. Só vale quando duas leituras seguidas derem o mesmo número.
+2. Faça um **controle positivo**: uma palavra que com certeza está naquele jornal, como o nome da cidade onde ele era impresso. Veio número alto? A soma está funcionando.
+3. Faça um **controle negativo**: uma frase inventada, como `"Zzqx Jatobazeiro"`. Tem que dar zero. Deu número? Você está lendo outra coisa na tela.
+4. Só então anote o seu resultado, com a data.
+
+**Exemplo inventado:** `"Jatobá Curió" Serra Azul` mostra 0 em todas as décadas, e a pesquisa conclui que a família nunca aparece ligada a Serra Azul. Refeita com calma, a mesma busca devolve 130 páginas. A conclusão era o contrário do que o acervo diz.
+
+**O que testamos:** em 29/12/2026, no *Diario de Pernambuco*, uma busca de sobrenome mais município foi anotada como zero e, refeita com os dois controles, devolveu 130 páginas. Uma frase inventada deu zero em todos os 17 acervos do jornal, como se espera.
+
+**Quando engana:** o zero de verdade também existe. Alguns títulos mostram a frase "Sem ocorrências", e outros deixam só a tabela zerada, que é exatamente o que aparece enquanto carrega. Com a tabela zerada e sem a frase, quem separa uma coisa da outra é o controle negativo.
+
+### A página também existe em PDF, por endereço
+
+Cada página digitalizada tem um PDF em `hemeroteca-pdf.bn.gov.br/CODIGO/perCODIGO_ANO_EDICAO.pdf`, com o texto lido por máquina dentro. Buscadores indexam esses arquivos, então procurar a frase com `site:hemeroteca-pdf.bn.gov.br` às vezes mostra o trecho do texto automático e leva direto à edição.
+
+**Exemplo inventado:** `"Jatobá Curió" site:hemeroteca-pdf.bn.gov.br` devolve `hemeroteca-pdf.bn.gov.br/128066/per128066_1901_00252.pdf`, e no resumo aparece uma linha de processo com o nome. É a edição 252 de 1901.
+
+**O que testamos:** em 23 e 29/12/2026, a busca por buscador devolveu endereços nesse formato, com trecho de texto automático citando um sobrenome e um município na mesma página. **Baixar o PDF não funcionou**: as tentativas caíram antes de o arquivo chegar, e não sabemos se a causa é o servidor ou a rede de quem tentou. Abrir no navegador, não testamos.
+
+**Quando engana:** o resumo do buscador junta linhas distantes da mesma página, então o nome e o lugar podem não ter relação nenhuma; e o índice do buscador cobre só parte do acervo.
+
 ## Opcional: pela rua ou pelo trabalho
 Gasta muito. Só use quando a busca pelo nome falhou **e** você já sabe, por um papel, a rua com número, a loja ou a fábrica. Com "lavrador" e nome de cidade não adianta.
 
