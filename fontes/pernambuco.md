@@ -11,7 +11,7 @@ Quem conferiu e quando: brunomartinsmv, dezembro de 2026. Endereços verificados
 | FamilySearch, Igreja Católica (1762 a 2002) e Registro Civil de Pernambuco (1804 a 2023) | Batismos, casamentos, óbitos paroquiais e registros civis do Recife, Olinda, Zona da Mata, Agreste e Sertão | Conta grátis no navegador ([Pesquisar no FamilySearch](https://www.familysearch.org/pt/search/)). Procure também pelo Catálogo e em Imagens, porque muitas freguesias do interior só aparecem navegando por lugar | exige login no navegador; não testado aqui |
 | FamilySearch, texto completo: "Recife, Pernambuco. Genealogies" | Recortes de livros e notas de genealogistas sobre famílias de Pernambuco, também do século 20. Serve para achar para onde foi cada ramo | Conta grátis. Junte dois termos obrigatórios: `+"Barão do Jatobá" +"Curió"`, com o título na grafia antiga (Marquez). Veja também a imagem seguinte: a lista continua. Folha deitada sai ilegível: gire em "Ajustar imagem" | testado em 27/12/2026: um título e um sobrenome trouxeram a folha certa. É livro, não registro, e pode pular filho. Dica de [pedroapsm](https://github.com/pedroapsm), na issue [267](https://github.com/jotage0410/genealogia-brasil/issues/267) |
 | [Hemeroteca Digital Brasileira](https://memoria.bn.gov.br/hdb/uf.aspx), Biblioteca Nacional | Destaque para o *Diario de Pernambuco* (o jornal em circulação mais antigo da América Latina, desde 1825), além de folhas de Olinda, Goiana, Caruaru, Garanhuns e Petrolina | Grátis no navegador; pede código de verificação ao abrir páginas. O *Diario de Pernambuco* noticiava óbitos, editais, navios e negócios de todo o Nordeste, não só de Pernambuco | usado em pesquisas anteriores; exige navegador e código |
-| [*Diario de Pernambuco* no Internet Archive](https://archive.org/search?query=identifier%3ADiarioDePernambuco_PE*) | **36.895 edições, de 1825 a 1959**, quase sem buracos: perto de 3.000 por década, e o jornal saía uns 310 dias por ano | Grátis, sem login e **sem código de verificação**: é o mesmo jornal da Hemeroteca, com o texto já lido por máquina, pesquisável e baixável. Passo a passo em [Como ler o Diario de Pernambuco sem código de verificação](#como-ler-o-diario-de-pernambuco-sem-código-de-verificação) | em 29/12/2026 contei as edições por década, procurei um nome no acervo inteiro, abri 14 edições e li o trecho em cada uma |
+| [*Diario de Pernambuco* no Internet Archive](https://archive.org/search?query=identifier%3ADiarioDePernambuco_PE*) | **36.890 edições, de 1825 a 1959**: cerca de 3.000 por década entre 1830 e 1949, menos nos anos 1820 (410) e 1950 (1.471) | Grátis, sem login e **sem código de verificação**, com texto automático que dá para procurar e baixar. Passo a passo em [Como ler o Diario de Pernambuco sem código de verificação](#como-ler-o-diario-de-pernambuco-sem-código-de-verificação) | em 29/12/2026 contei as edições por década e li trechos de 11 edições no texto automático; não conferi na imagem |
 | [Projeto Resgate (Capitania de Pernambuco)](https://resgate.bn.gov.br), BN / AHU | Documentos coloniais do Arquivo Histórico Ultramarino: sesmarias, patentes, requerimentos, devassas e listas de moradores | Grátis no navegador; pode pedir verificação humana. Como Pernambuco foi capitania-mãe de boa parte do Nordeste, traz também papéis antigos de Alagoas, Paraíba, Rio Grande do Norte e Ceará | conferido em 26/12/2026; falta controle |
 | [Portal do TJPE](https://www.tjpe.jus.br) | Consulta processual, Diário de Justiça Eletrônico e informações do Memorial da Justiça de Pernambuco | Grátis no navegador para editais e informações sobre acervo judicial histórico | endereço abriu em 27/12/2026; falta busca de controle |
 | [Digitarq, Inquisição de Lisboa](https://digitarq.arquivos.pt) | Processos da visitação do Santo Ofício a Pernambuco e Itamaracá (1593 a 1595) e processos posteriores de cristãos-novos | Grátis, sem login. Passo a passo em [Inquisição](../metodos/18-inquisicao.md) | testado em [18-inquisicao.md](../metodos/18-inquisicao.md) |
@@ -122,44 +122,35 @@ O [recenseamento de 1920, volume de Pernambuco](https://archive.org/details/rece
 
 ## Como ler o Diario de Pernambuco sem código de verificação
 
-A Hemeroteca da Biblioteca Nacional pede código de verificação a cada página aberta desde outubro de 2025, e isso trava qualquer leitura em série. O mesmo jornal está no Internet Archive, aberto: em 29/12/2026 contei **36.895 edições**, de 1825 a 1959, com perto de 3.000 por década em todas as décadas desse intervalo. Os identificadores seguem o padrão `DiarioDePernambuco_PE_<ano>_<nnnnn>`, em que o último número é a edição daquele ano, não o dia.
+A Hemeroteca pede código de verificação para abrir páginas, e isso trava a leitura em série. O mesmo jornal está aberto no Internet Archive: em 29/12/2026 contei **36.890 edições**, de 1825 a 1959. O identificador segue o padrão `DiarioDePernambuco_PE_<ano>_<nnnnn>`. O último número é a ordem da edição no ano, **não o dia**: a 00068 de 1910 é de 27 de março. Tire a data do cabeçalho do jornal.
 
-Serve para a Hemeroteca e o Archive se completarem: a Hemeroteca conta quantas páginas trazem um termo, sem abrir nenhuma, e o Archive deixa ler.
-
-**Contar as edições de um ano ou de uma década:**
+**Contar as edições de uma década:**
 
 ```
 https://archive.org/advancedsearch.php?q=identifier:DiarioDePernambuco_PE_191*&rows=0&output=json
 ```
 
-**Procurar um nome dentro do texto de tudo que o Archive guarda** (não só deste jornal) — este é o serviço que a página `archive.org/search?...&sin=TXT` usa por baixo:
+**Procurar um nome dentro do texto** de tudo que o Archive guarda, não só deste jornal. É o que a opção de busca no texto do site usa por baixo:
 
 ```
-https://archive.org/services/search/beta/page_production/?service_backend=fts&user_query=%22Bento%20Jataoba%20de%20Siqueira%22&hits_per_page=50&page=1&aggregations=false
+https://archive.org/services/search/beta/page_production/?service_backend=fts&user_query=%22Zzqx%20Jatobazeiro%20Inexistente%22&hits_per_page=50&page=1&aggregations=false
 ```
 
-O nome desse exemplo é inventado: copiando a consulta como está, ela deve voltar `succeeded: true` com zero resultados, e serve de controle para saber que o serviço respondeu. Trocando pelo nome que você procura, cada resultado traz o identificador, o título e o trecho com o termo destacado entre `{{{` e `}}}`. Para ficar só com este jornal, fique com os identificadores que começam por `DiarioDePernambuco`.
+O nome do exemplo é inventado e serve de controle: deu zero, com `succeeded: true`, nas três vezes em que repeti. Troque pelo nome que você procura. Cada resultado traz o identificador e o trecho, com o termo entre `{{{` e `}}}`. Para ficar só com este jornal, use os identificadores que começam por `DiarioDePernambuco`.
 
-**Baixar o texto de uma edição:** `https://archive.org/metadata/<identificador>` lista os arquivos; o texto é o que termina em `_djvu.txt`, e você o lê em `https://archive.org/stream/<identificador>/<arquivo>`, dentro de um `<pre>`. O caminho `archive.org/download/...` redireciona para servidores de nó (`ia######.us.archive.org`), que nem sempre estão liberados.
+**Baixar o texto de uma edição:** `https://archive.org/stream/<identificador>/<identificador>_djvu.txt`.
 
-### Quatro armadilhas, todas testadas em 29/12/2026
+### Armadilhas, testadas em 29/12/2026
 
-1. **Escreva o nome sem acento.** Com acento, a mesma busca que funciona passa a falhar. Dos nomes que procurei em 29/12/2026, todos os que tinham acento falharam em dez tentativas seguidas, e os mesmos nomes escritos sem acento voltaram na primeira: um deles devolveu 97 resultados. O índice parece guardar o texto sem acento.
-2. **Confira o campo `succeeded` da resposta.** Quando o serviço falha, ele devolve `{"hits": {"hits": null}}` com `succeeded: false`, **idêntico a um zero de verdade**. Sem olhar esse campo, você anota como "não existe" o que apenas não foi procurado. Zero só vale com `succeeded: true`.
-3. **Frase muito comum derruba a busca.** Um sobrenome composto sozinho e `"Diario de Pernambuco"` devolveram `succeeded: false` em todas as tentativas; os nomes completos voltaram na hora. Procure pelo nome completo, não pelo sobrenome solto, e não confie em juntar um sobrenome comum com `AND` a um município: foi o que mais falhou.
-4. **O texto automático troca letras, e muito.** Numa única linha que li em 29/12/2026, "Bezerros" saiu como "Bazarros", "criminosos" como "iminosos", "furto" como "turto" e "morte" como "morta"; num sobrenome, o "i" virou "í" com acento. Procure também pelas trocas prováveis, e leia o trecho inteiro em vez de confiar no destaque.
+1. **Falha parece zero.** A busca cai com frequência (erro 502). Quando cai, a lista de resultados vem vazia, como se o nome não existisse. A diferença está no campo `succeeded`: zero só vale com `succeeded: true`.
+2. **A mesma busca pode falhar agora e funcionar depois.** Um nome que falhou em dez tentativas seguidas respondeu cerca de uma hora mais tarde, com três resultados. Anote as que falharam e volte a elas.
+3. **Com ou sem acento, tente os dois.** Quando as duas formas responderam, o total foi o mesmo. Mas às vezes só uma delas responde, e não é sempre a mesma.
+4. **O texto automático troca letras e mistura colunas.** Numa única linha, "Bezerros" saiu "Bazarros" e "furto" saiu "turto". O pedaço de uma coluna pode aparecer no meio da outra, até com a data errada. Antes de anotar, confira a data e o trecho na imagem.
+5. **Juntar as edições de um lugar não cobre o lugar inteiro.** Dá para reunir as edições que trazem "comarca do ..." ou "municipio do ..." e procurar o sobrenome só nelas. É um bom atalho, mas deixa de fora as que citam o lugar de outro jeito. Zero nesse recorte não descarta ninguém.
 
-### Por onde um nome do interior aparece
+### Onde aparecia gente comum
 
-O jornal era da capital e quase não falava de gente pobre do campo. Nas edições que abri, os nomes do interior apareciam em quatro lugares, todos listas:
-
-- **Expediente da Secretaria da Justiça**, com quem foi recolhido à casa de detenção, o motivo e o município;
-- **sessões do Superior Tribunal de Justiça**, com apelações e habeas corpus, por comarca;
-- **despachos do Tesouro do Estado**, com requerimentos deferidos e indeferidos;
-- **listas de jurados e de votantes** por freguesia.
-
-Um recorte útil para procurar um sobrenome num município só: junte os identificadores das edições que citam aquele lugar (para um município do Agreste, `"comarca do ..."` deu 968 resultados, `"villa do ..."` 760, `"municipio do ..."` 445 e `"freguezia do ..."` 155, e as quatro juntas deram 750 edições diferentes), baixe o texto dessas edições e procure o sobrenome nelas. Sai muito mais barato do que varrer as 36.895.
-
+Nas edições que li, os nomes saíam sobretudo em listas: presos recolhidos à casa de detenção (com o motivo e, às vezes, o município), julgamentos do Superior Tribunal, despachos de requerimentos, jurados sorteados, óbitos e batizados com o nome dos pais. As listas de jurados e de batizados que li eram do Recife.
 
 ## Cuidados daqui
 
